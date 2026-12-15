@@ -1,5 +1,11 @@
 <Solution>
-  <Folder Name="/src/">
+  <Folder Name="/src/" />
+  <Folder Name="/src/Application/" />
+  <Folder Name="/src/Domain/" />
+  <Folder Name="/src/Infrastructure/">
+    <Project Path="Todo.Infrastructure/Todo.Infrastructure.csproj" Id="f6a55876-ee66-4a43-8334-889f2fa24414" />
+  </Folder>
+  <Folder Name="/src/Presentation/">
     <Project Path="ToDo.API/ToDo.API.csproj" />
   </Folder>
 </Solution>

@@ -1,9 +1,17 @@
+using ToDo.API;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 
 builder.Services.AddControllers();
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
+
+//added builder service for config
+builder.Services.AddInfrastructure(builder.Configuration );
+//ends here
+
+
 builder.Services.AddOpenApi();
 
 var app = builder.Build();
